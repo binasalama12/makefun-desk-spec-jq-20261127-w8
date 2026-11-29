@@ -1,3 +1,9 @@
+# makefun-desk-spec-jq-20261127-w8
+
+[![make.fun · desk-spec-jq-20261127](https://make.fun/badge/desk-spec-jq-20261127.svg)](https://make.fun/bounty/desk-spec-jq-20261127?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-jq-20261127)
+[![rank](https://make.fun/badge/desk-spec-jq-20261127/binasalama12/makefun-desk-spec-jq-20261127-w8/rank.svg)](https://make.fun/bounty/desk-spec-jq-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-jq-20261127)
+[![reward](https://make.fun/badge/desk-spec-jq-20261127/binasalama12/makefun-desk-spec-jq-20261127-w8/reward.svg)](https://make.fun/bounty/desk-spec-jq-20261127?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-jq-20261127)
+
 # The jq in JavaScript desk: a round's entry
 
 This is the whole entry for a round of the spec-jq build on make.fun: one file, `DESK.json`, naming the campaign the
